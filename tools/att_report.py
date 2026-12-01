@@ -2,15 +2,20 @@ import sys,datetime as D,collections,html; sys.path.insert(0,__import__('os').pa
 from parse_frp import cells
 recs=[];cur={}
 import argparse
-ap=argparse.ArgumentParser();ap.add_argument('out');ap.add_argument('files',nargs='+');ap.add_argument('--exclude',default='');ap.add_argument('--only',default='')
+ap=argparse.ArgumentParser();ap.add_argument('out');ap.add_argument('files',nargs='+');ap.add_argument('--exclude',default='');ap.add_argument('--only',default='');ap.add_argument('--names',default='')
 A=ap.parse_args()
-allc=[c for f in A.files for c in cells(f)]
+allc=[c for f in A.files if not f.endswith('.dat') for c in cells(f)]
+NM=dict(kv.split('=',1) for kv in A.names.split(',') if '=' in kv)
+for f in [f for f in A.files if f.endswith('.dat')]:
+    for ln in open(f,encoding='utf-8',errors='ignore'):
+        q=ln.split()
+        if len(q)>=3: d=D.datetime.strptime(q[1]+' '+q[2][:5],'%Y-%m-%d %H:%M'); recs.append({'id':q[0],'name':NM.get(q[0],'رقم '+q[0]),'dt':d.strftime('%d/%m/%Y %H:%M')})
 for x,y,t in allc:
     if x==36: cur={'id':t}
     elif x==122: cur['name']=t
     elif __import__('re').match(r'\d\d/\d\d/\d{4} \d\d:\d\d$',t): cur['dt']=t; recs.append(cur)
 recs=[r for r in recs if r.get('dt','')[:2].isdigit() and r['id'] not in A.exclude.split(',') and (not A.only or r['id'] in A.only.split(','))]
-names=collections.OrderedDict(); P=collections.defaultdict(lambda: collections.defaultdict(list))
+names=collections.OrderedDict(); YM=D.datetime.strptime(recs[0]['dt'],'%d/%m/%Y %H:%M') if recs else D.datetime(2026,10,1); P=collections.defaultdict(lambda: collections.defaultdict(list))
 for r in sorted(recs,key=lambda r:(int(r['id']),D.datetime.strptime(r['dt'],'%d/%m/%Y %H:%M'))):
     dt=D.datetime.strptime(r['dt'],'%d/%m/%Y %H:%M'); names[r['id']]=r['name']; P[r['id']][dt.day].append(dt.time())
 import os
@@ -25,8 +30,8 @@ for eid,nm in names.items():
     rows=[]
     for start in (1,11,21):
         hdr=[];cel=[]
-        for d in range(start,start+10):
-            day=D.date(2026,10,d); wd=day.strftime('%a'); hdr.append(f'<th>{d:02d}<br><small>{AR[wd]}</small></th>')
+        for d in range(start,start+(10 if start<21 else (D.date(YM.year+YM.month//12,YM.month%12+1,1)-D.timedelta(days=1)).day-20)):
+            day=D.date(YM.year,YM.month,d); wd=day.strftime('%a'); hdr.append(f'<th>{d:02d}<br><small>{AR[wd]}</small></th>')
             ps=P[eid].get(d,[])
             i=next((p for p in ps if p<CUT),None); o=next((p for p in ps if p>=CUT),None)
             if wd=='Fri' and not ps: cel.append('<td class="fri">جمعة</td>'); continue
@@ -62,7 +67,7 @@ table{{border-collapse:collapse;width:100%}}td,th{{border:1px solid #9fb0c0;text
 .late{{color:#b02a2a;font-weight:bold}}.miss{{color:#c27a00;font-weight:bold;font-size:9px}}.r{{color:#b02a2a;font-size:8px}}
 .leg{{margin:6px 0;font-size:9.5px}}.leg span{{display:inline-block;padding:1px 7px;margin-left:8px;border:1px solid #bbb}}
 </style></head><body>
-<h1>جدول حضور وانصراف السواقين</h1><div class="sub">الفترة 2026-10-01 إلى 2026-10-30 · الفترة الأولى 7:00 · الفترة الثانية 2:30 · الجمعة إجازة</div>
+<h1>جدول حضور وانصراف السواقين</h1><div class="sub">الفترة {YM.year}-{YM.month:02d}-01 إلى {YM.year}-{YM.month:02d}-{(D.date(YM.year+YM.month//12,YM.month%12+1,1)-D.timedelta(days=1)).day:02d} · الفترة الأولى 7:00 · الفترة الثانية 2:30 · الجمعة إجازة</div>
 <table class="sum"><tr><th>رقم البصمة</th><th>الاسم</th><th>أيام العمل</th><th>أيام الحضور</th><th>غياب</th><th>أيام كاملة (الفترتين)</th><th>لم يبصم الفترة الثانية</th><th>لم يبصم الفترة الأولى</th><th>تأخير الفترة الأولى (مرات)</th><th>مجموع التأخير ف1</th><th>تأخير الفترة الثانية (مرات)</th><th>مجموع التأخير ف2</th></tr>{srows}</table>
 <div class="leg"><span style="background:#f8d7d7">غياب</span><span style="background:#fff3d6">فترة بدون بصمة</span><span style="color:#b02a2a">أحمر = تأخير بعد 7:00 أو بعد 2:30 (بالدقائق)</span><span style="background:#eceff2">جمعة</span></div>
 <div style="font-size:9px;color:#556">طريقة القراءة: في كل خانة السطر الأول بصمة الفترة الأولى (7:00) والسطر الثاني بصمة الفترة الثانية (2:30). البصمة المكررة في نفس الفترة حُسبت مرة وحدة (الأولى فقط).</div>
