@@ -1,0 +1,2681 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="DOC_MST_TABLE">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DOC_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_ID_PO" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_NO" type="xs:long" minOccurs="0" />
+                <xs:element name="USER_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="AC_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="INV_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="ST_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="SM_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CE_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="COIN_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CUS_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CUS_ARNAME" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_DATE" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DOC_NOTA" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_NOTA_2" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_NOTA_3" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_RE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_TYPE" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_PAY_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_SHABAKH_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_INC_INV_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_DIS_INV_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_DIS_CARD_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_DIS_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_INC_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_TOT_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="VI_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_EQ" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_TAX_VAT_TYPE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_TAX_W_PRICE" type="xs:long" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="DOC_DET_TABLE">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DOC_D_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_TO_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC__ID_I" type="xs:long" minOccurs="0" />
+                <xs:element name="ST_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CLS_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CLS_NO" type="xs:string" minOccurs="0" />
+                <xs:element name="CLS_ARNAME" type="xs:string" minOccurs="0" />
+                <xs:element name="CLS_ENNAME" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_CLS_BARCODE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_UN_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_D_UN_NAME" type="xs:string" minOccurs="0" />
+                <xs:element name="CE_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="SM_ID_1" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_D_QLT" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_QLT_FREE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_QTY_ALL" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_PRICE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DIS1_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DIS2_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DIS3_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_INC1_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_INC2_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_INC3_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DATE_EX" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DOC_D_DATE_PR" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DOC_D_NOTA_1" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_PATCH_NO" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_IS_COLOR" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_IS_SIZE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_IS_SUM" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_D_TAX" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_IS_OUT" type="xs:long" minOccurs="0" />
+                <xs:element name="DATAMATRIX" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <DOC_MST_TABLE>
+    <DOC_ID>1</DOC_ID>
+    <DOC_ID_PO>1</DOC_ID_PO>
+    <DOC_NO>1</DOC_NO>
+    <USER_ID>1</USER_ID>
+    <AC_ID>227</AC_ID>
+    <INV_ID>0</INV_ID>
+    <ST_ID>1</ST_ID>
+    <SM_ID>0</SM_ID>
+    <CE_ID>0</CE_ID>
+    <COIN_ID>1</COIN_ID>
+    <CUS_ID>0</CUS_ID>
+    <CUS_ARNAME />
+    <DOC_DATE>2026-12-05T12:00:00+03:00</DOC_DATE>
+    <DOC_NOTA />
+    <DOC_NOTA_2 />
+    <DOC_NOTA_3 />
+    <DOC_RE />
+    <DOC_TYPE>1</DOC_TYPE>
+    <DOC_PAY_FORIGNVALUE>0</DOC_PAY_FORIGNVALUE>
+    <DOC_SHABAKH_FORIGNVALUE>0</DOC_SHABAKH_FORIGNVALUE>
+    <DOC_INC_INV_FORIGNVALUE>0</DOC_INC_INV_FORIGNVALUE>
+    <DOC_DIS_INV_FORIGNVALUE>0</DOC_DIS_INV_FORIGNVALUE>
+    <DOC_DIS_CARD_FORIGNVALUE>0</DOC_DIS_CARD_FORIGNVALUE>
+    <DOC_FORIGNVALUE>0</DOC_FORIGNVALUE>
+    <DOC_DIS_FORIGNVALUE>0</DOC_DIS_FORIGNVALUE>
+    <DOC_INC_FORIGNVALUE>0</DOC_INC_FORIGNVALUE>
+    <DOC_TOT_FORIGNVALUE>0</DOC_TOT_FORIGNVALUE>
+    <VI_ID>0</VI_ID>
+    <DOC_EQ>1</DOC_EQ>
+    <DOC_TAX_W_PRICE>0</DOC_TAX_W_PRICE>
+  </DOC_MST_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>0</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100162</CLS_NO>
+    <CLS_ARNAME>حجر قص ريستون 14 بوصه تايلندي الاصلي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>10</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>10</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>1</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100164</CLS_NO>
+    <CLS_ARNAME>حجر قص ريستون 16 بوصه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>2</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100166</CLS_NO>
+    <CLS_ARNAME>حجر قص جرندنج ايطالى اقل سماكة 9 بوصه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>63</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>63</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>3</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100211</CLS_NO>
+    <CLS_ARNAME>سنفرة قاعدة صاروخ لزق 4.5بوصة</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>4</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100274</CLS_NO>
+    <CLS_ARNAME>حجر قص 9 بوصه اقل سماكه بوصة خفيف</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>20</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>20</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>5</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100598</CLS_NO>
+    <CLS_ARNAME>فرشه كوب نحاس مقاس4 بوصه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>6</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100666</CLS_NO>
+    <CLS_ARNAME>حجر قص 4.5 بوصة سلوفاني</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>9</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>9</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>7</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>1001206</CLS_NO>
+    <CLS_ARNAME>حجر قص 9 بوصة سلوفيني PREMA FLEX</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>25</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>25</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>8</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>1001259</CLS_NO>
+    <CLS_ARNAME>حجر قص 4.5 اقل سماكة makute</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>90</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>90</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>9</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>1001398</CLS_NO>
+    <CLS_ARNAME>حجر قص الماني 9 بوصة كيداس</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>9</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>9</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>10</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000813</CLS_NO>
+    <CLS_ARNAME>حجر قص رخام 4.5 بوصة كوري</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>11</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000979</CLS_NO>
+    <CLS_ARNAME>حجر قص خشب 9 بوصة</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>12</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001129</CLS_NO>
+    <CLS_ARNAME>حجر جلخ 7 بوصة توتال</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>17</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>17</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>13</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001433</CLS_NO>
+    <CLS_ARNAME>طقم فرشة صاروخ 5 قطع تايواني</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>14</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40521</CLS_NO>
+    <CLS_ARNAME>سلقون رمادي 16 كيلو براميل</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>13</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>13</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>15</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40742</CLS_NO>
+    <CLS_ARNAME>سليكون مثبت باتكس 250</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>16</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40803</CLS_NO>
+    <CLS_ARNAME>معجون سليكون ابيض</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>17</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40810</CLS_NO>
+    <CLS_ARNAME>طقم ريجه معطر سياره</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>18</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100067</CLS_NO>
+    <CLS_ARNAME>بويا المنيوم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>8</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>8</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>19</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100070</CLS_NO>
+    <CLS_ARNAME>سلقون امريكي فورتكس رمادي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>20</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100075</CLS_NO>
+    <CLS_ARNAME>بودره ذهبي 500 جرام</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>21</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100083</CLS_NO>
+    <CLS_ARNAME>بويا اس 421</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>6</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>6</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>22</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100084</CLS_NO>
+    <CLS_ARNAME>بويا اس 423</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>23</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100085</CLS_NO>
+    <CLS_ARNAME>بويا اس 424</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>24</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100089</CLS_NO>
+    <CLS_ARNAME>بويا اس اسود</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>25</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100098</CLS_NO>
+    <CLS_ARNAME>سلقون رمادى طاووس 6 كيلو</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>26</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100101</CLS_NO>
+    <CLS_ARNAME>بويه اسود  400  جرام حليف</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>27</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100114</CLS_NO>
+    <CLS_ARNAME>بويا اسود 4 كيلو</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>6</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>6</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>28</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100124</CLS_NO>
+    <CLS_ARNAME>بويا رقم 421- 3 لتر كارت</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>29</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100125</CLS_NO>
+    <CLS_ARNAME>سلقون رمادي 4 كيلو كارت</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>30</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100126</CLS_NO>
+    <CLS_ARNAME>سلقون احمر 3 كيلو كارت</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>31</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100242</CLS_NO>
+    <CLS_ARNAME>بخاخ فوم اماراتى 750ملى</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>19</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>19</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>32</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100281</CLS_NO>
+    <CLS_ARNAME>فوم 750 مم تركي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>33</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100658</CLS_NO>
+    <CLS_ARNAME>فرشة بوية احمر 1بوصة YM</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>5</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>34</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100660</CLS_NO>
+    <CLS_ARNAME>فرشة بوية احمر 3بوصةYM</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>35</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100986</CLS_NO>
+    <CLS_ARNAME>معجون حديد رمادي POLYDRY</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>36</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>1001058</CLS_NO>
+    <CLS_ARNAME>بويا اس 414</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>37</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>1001127</CLS_NO>
+    <CLS_ARNAME>بويا اسود برميل كبير</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>38</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000443</CLS_NO>
+    <CLS_ARNAME>بويا رقم 414 الصباغ</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>39</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000778</CLS_NO>
+    <CLS_ARNAME>سلقون رمادي 18كيلو</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>40</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001012</CLS_NO>
+    <CLS_ARNAME>سليكون الماني اسود weackar</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>10</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>10</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>41</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001013</CLS_NO>
+    <CLS_ARNAME>سليكون الماني شفاف weakcar</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>8</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>8</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>42</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001014</CLS_NO>
+    <CLS_ARNAME>سليكون الماني ابيض weakcar</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>147</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>147</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>43</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001015</CLS_NO>
+    <CLS_ARNAME>سليكون الماني بيج weakcar</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>44</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40537</CLS_NO>
+    <CLS_ARNAME>كفر صبه بدون قاعدة</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>45</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40540</CLS_NO>
+    <CLS_ARNAME>كفر قاعدة مسمار  دوار احمر</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>9</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>9</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>46</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40808</CLS_NO>
+    <CLS_ARNAME>بكره ميزان باب مع كفر برتقالي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>14</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>14</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>47</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40826</CLS_NO>
+    <CLS_ARNAME>كفر حديد احمر 4 بوصه متحرك</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>48</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100286</CLS_NO>
+    <CLS_ARNAME>مفصلات عادى مقاس 20 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>52</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>52</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>49</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100287</CLS_NO>
+    <CLS_ARNAME>مفصلات عادى مقاس 25 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>128</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>128</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>50</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100288</CLS_NO>
+    <CLS_ARNAME>مفصلات عادى مقاس 30 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>51</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100289</CLS_NO>
+    <CLS_ARNAME>مفصلات عادى مقاس 40 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>13</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>13</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>52</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100292</CLS_NO>
+    <CLS_ARNAME>مفصلات ديكور  مقاس 40 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>13</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>13</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>53</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100293</CLS_NO>
+    <CLS_ARNAME>رمان اصفر مقاس 50ملى</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>26</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>26</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>54</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100294</CLS_NO>
+    <CLS_ARNAME>رمان ابيض مجلفن تركى مقاس 6</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>13</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>13</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>55</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100296</CLS_NO>
+    <CLS_ARNAME>رمان ابيض مجلفن تركى مقاس 8</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>27</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>27</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>56</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100716</CLS_NO>
+    <CLS_ARNAME>كفر 75 متحرك فرامل</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>57</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100717</CLS_NO>
+    <CLS_ARNAME>كفر 100متحرك فرامل</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>58</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100785</CLS_NO>
+    <CLS_ARNAME>كفرات مجاري ايطالي  وسط</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>34</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>34</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>59</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100789</CLS_NO>
+    <CLS_ARNAME>كفرات مجاري سحاب كبير</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>60</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100793</CLS_NO>
+    <CLS_ARNAME>كفر صناعي متحرك 100مم وينر</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>61</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100797</CLS_NO>
+    <CLS_ARNAME>كفر صناعى ثابت 75 ملى</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>62</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>1001305</CLS_NO>
+    <CLS_ARNAME>كفر متحرك فرامل 85 ملي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>10</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>10</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>63</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000361</CLS_NO>
+    <CLS_ARNAME>كفر برتقالي 75 ملي متحرك</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>6</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>6</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>64</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000413</CLS_NO>
+    <CLS_ARNAME>كفر برتقالي 65 ملي متحرك بفرامل</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>65</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000414</CLS_NO>
+    <CLS_ARNAME>كفر برتقالي 125 ملي متحرك فرامل</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>66</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000417</CLS_NO>
+    <CLS_ARNAME>كفر برتقالي 100 ملي متحرك</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>67</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000811</CLS_NO>
+    <CLS_ARNAME>مفصلات ذهبي مشكل</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>26</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>26</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>68</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000899</CLS_NO>
+    <CLS_ARNAME>مفصلات باب خشب ذهبي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>69</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001017</CLS_NO>
+    <CLS_ARNAME>طقم كفرات احمر 4 قطع متحرك 40 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>70</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001451</CLS_NO>
+    <CLS_ARNAME>كفر برتقالي ثابت 75 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>71</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001452</CLS_NO>
+    <CLS_ARNAME>كفر برتقالي 125 ملي ثابت</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>72</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>1324</CLS_NO>
+    <CLS_ARNAME>كالون خشب مع اليد</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>73</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>2028</CLS_NO>
+    <CLS_ARNAME>قفل اسود 32 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>5</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>74</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>40560</CLS_NO>
+    <CLS_ARNAME>كالون تركي حديد 70مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>75</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>100137</CLS_NO>
+    <CLS_ARNAME>مسكه ذهبي كبير راقية - الوان</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>11</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>11</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>76</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000468</CLS_NO>
+    <CLS_ARNAME>قفل درج تايلندي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>8</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>8</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>77</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000851</CLS_NO>
+    <CLS_ARNAME>قفل شيزا 40 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>78</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12000854</CLS_NO>
+    <CLS_ARNAME>قفل شيزا 70 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>5</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>79</DOC_D_ID>
+    <DOC_ID>1</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>0</CLS_ID>
+    <CLS_NO>12001355</CLS_NO>
+    <CLS_ARNAME>كالون خشب 50 مم تركي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>25</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>25</DOC_QTY_ALL>
+    <DOC_D_PRICE>0</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1 />
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+</NewDataSet>
