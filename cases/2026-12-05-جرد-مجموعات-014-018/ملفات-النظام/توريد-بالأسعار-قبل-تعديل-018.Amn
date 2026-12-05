@@ -1,0 +1,5113 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="DOC_MST_TABLE">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DOC_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_ID_PO" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_NO" type="xs:long" minOccurs="0" />
+                <xs:element name="USER_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="AC_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="INV_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="ST_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="SM_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CE_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="COIN_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CUS_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CUS_ARNAME" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_DATE" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DOC_NOTA" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_NOTA_2" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_NOTA_3" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_RE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_TYPE" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_PAY_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_SHABAKH_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_INC_INV_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_DIS_INV_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_DIS_CARD_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_DIS_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_INC_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_TOT_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="VI_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_EQ" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_TAX_VAT_TYPE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_TAX_W_PRICE" type="xs:long" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="DOC_DET_TABLE">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="DOC_D_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_TO_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC__ID_I" type="xs:long" minOccurs="0" />
+                <xs:element name="ST_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CLS_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="CLS_NO" type="xs:string" minOccurs="0" />
+                <xs:element name="CLS_ARNAME" type="xs:string" minOccurs="0" />
+                <xs:element name="CLS_ENNAME" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_CLS_BARCODE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_UN_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_D_UN_NAME" type="xs:string" minOccurs="0" />
+                <xs:element name="CE_ID" type="xs:long" minOccurs="0" />
+                <xs:element name="SM_ID_1" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_D_QLT" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_QLT_FREE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_QTY_ALL" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_PRICE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DIS1_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DIS2_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DIS3_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_INC1_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_INC2_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_INC3_FORIGNVALUE" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_DATE_EX" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DOC_D_DATE_PR" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DOC_D_NOTA_1" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_PATCH_NO" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_IS_COLOR" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_IS_SIZE" type="xs:string" minOccurs="0" />
+                <xs:element name="DOC_D_IS_SUM" type="xs:long" minOccurs="0" />
+                <xs:element name="DOC_D_TAX" type="xs:double" minOccurs="0" />
+                <xs:element name="DOC_D_IS_OUT" type="xs:long" minOccurs="0" />
+                <xs:element name="DATAMATRIX" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <DOC_MST_TABLE>
+    <DOC_ID>302</DOC_ID>
+    <DOC_ID_PO>302</DOC_ID_PO>
+    <DOC_NO>1</DOC_NO>
+    <USER_ID>1</USER_ID>
+    <AC_ID>249</AC_ID>
+    <INV_ID>0</INV_ID>
+    <ST_ID>1</ST_ID>
+    <SM_ID>0</SM_ID>
+    <CE_ID>0</CE_ID>
+    <COIN_ID>1</COIN_ID>
+    <CUS_ID>0</CUS_ID>
+    <CUS_ARNAME />
+    <DOC_DATE>2026-12-05T10:11:57+03:00</DOC_DATE>
+    <DOC_NOTA>توريد جرد المعرض - العام  2026- المكتب </DOC_NOTA>
+    <DOC_NOTA_2 />
+    <DOC_NOTA_3 />
+    <DOC_RE />
+    <DOC_TYPE>1</DOC_TYPE>
+    <DOC_PAY_FORIGNVALUE>22062.94</DOC_PAY_FORIGNVALUE>
+    <DOC_SHABAKH_FORIGNVALUE>0</DOC_SHABAKH_FORIGNVALUE>
+    <DOC_INC_INV_FORIGNVALUE>0</DOC_INC_INV_FORIGNVALUE>
+    <DOC_DIS_INV_FORIGNVALUE>0</DOC_DIS_INV_FORIGNVALUE>
+    <DOC_DIS_CARD_FORIGNVALUE>0</DOC_DIS_CARD_FORIGNVALUE>
+    <DOC_FORIGNVALUE>0</DOC_FORIGNVALUE>
+    <DOC_DIS_FORIGNVALUE>0</DOC_DIS_FORIGNVALUE>
+    <DOC_INC_FORIGNVALUE>0</DOC_INC_FORIGNVALUE>
+    <DOC_TOT_FORIGNVALUE>0</DOC_TOT_FORIGNVALUE>
+    <VI_ID>0</VI_ID>
+    <DOC_EQ>1</DOC_EQ>
+    <DOC_TAX_W_PRICE>0</DOC_TAX_W_PRICE>
+  </DOC_MST_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>0</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8048</CLS_ID>
+    <CLS_NO>2037</CLS_NO>
+    <CLS_ARNAME>زاويه لحام مغناطيس 3 بوصة</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>4</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>12</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>1</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8108</CLS_ID>
+    <CLS_NO>2049</CLS_NO>
+    <CLS_ARNAME>خرامه هولسو 64 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>10</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>10</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>2</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8111</CLS_ID>
+    <CLS_NO>2052</CLS_NO>
+    <CLS_ARNAME>خرامه هولسو 32 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>6</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>18</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>3</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8492</CLS_ID>
+    <CLS_NO>40224</CLS_NO>
+    <CLS_ARNAME>طقم تسنين صغير</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>12</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>36</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>4</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8596</CLS_ID>
+    <CLS_NO>40240</CLS_NO>
+    <CLS_ARNAME>زرادية winner عادي 7 بوصة</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>10</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>10</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>5</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8728</CLS_ID>
+    <CLS_NO>40257</CLS_NO>
+    <CLS_ARNAME>حبوب مسدس تايواني 8 - 16</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>10</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>10</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.8</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>28</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>6</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8731</CLS_ID>
+    <CLS_NO>40260</CLS_NO>
+    <CLS_ARNAME>حبوب مسدس تايواني 21</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>4.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>9</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>7</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8732</CLS_ID>
+    <CLS_NO>40261</CLS_NO>
+    <CLS_ARNAME>حبوب مسدس تايواني 22</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>4.8</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>4.8</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>8</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8735</CLS_ID>
+    <CLS_NO>40264</CLS_NO>
+    <CLS_ARNAME>حبوب مسدس تايواني 28</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>8.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>8.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>9</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8736</CLS_ID>
+    <CLS_NO>40265</CLS_NO>
+    <CLS_ARNAME>حبوب مسدس تايواني 29</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>8.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>8.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>10</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>9113</CLS_ID>
+    <CLS_NO>40336</CLS_NO>
+    <CLS_ARNAME>مفتاح مشترك الماني 17 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>6.84</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>6.84</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>11</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>9287</CLS_ID>
+    <CLS_NO>40381</CLS_NO>
+    <CLS_ARNAME>يد اتوماتيك متحركه 10 بوصه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>4.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>4.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>12</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>9288</CLS_ID>
+    <CLS_NO>40382</CLS_NO>
+    <CLS_ARNAME>يد اتوماتيك متحركه 12 بوصه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>5.25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>10.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>13</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10132</CLS_ID>
+    <CLS_NO>40484</CLS_NO>
+    <CLS_ARNAME>هوك بيضاوي 10 مم صاموله</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.1</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>2.1</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>14</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10133</CLS_ID>
+    <CLS_NO>40485</CLS_NO>
+    <CLS_ARNAME>هوك بيضاوي 14 سم كبير صاموله</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>53</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>53</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.9</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>153.7</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>15</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10139</CLS_ID>
+    <CLS_NO>40491</CLS_NO>
+    <CLS_ARNAME>بكره رفع احمر 1 طن </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>22.55</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>22.55</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>16</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10142</CLS_ID>
+    <CLS_NO>40494</CLS_NO>
+    <CLS_ARNAME>قفيز حرف دي 16 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>214</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>214</DOC_QTY_ALL>
+    <DOC_D_PRICE>3.1</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>663.4</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>17</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10210</CLS_ID>
+    <CLS_NO>40504</CLS_NO>
+    <CLS_ARNAME>ريشه حفر خشب 16 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>4</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>8</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>18</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10272</CLS_ID>
+    <CLS_NO>40515</CLS_NO>
+    <CLS_ARNAME>ريشه هولسو حديد 40 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>14</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>14</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>19</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10273</CLS_ID>
+    <CLS_NO>40516</CLS_NO>
+    <CLS_ARNAME>ريشه هولسو حديد 42 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>14.7</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>14.7</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>20</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10492</CLS_ID>
+    <CLS_NO>40567</CLS_NO>
+    <CLS_ARNAME>ميزان بلبل خيط</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>7.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>7.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>21</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>11014</CLS_ID>
+    <CLS_NO>40644</CLS_NO>
+    <CLS_ARNAME>ريشه هلتى حفر خشب 12 / 400</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>7</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>21</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>22</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>11015</CLS_ID>
+    <CLS_NO>40645</CLS_NO>
+    <CLS_ARNAME>ريشه هلتى حفر خشب 14 / 400</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>9</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>18</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>23</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>11017</CLS_ID>
+    <CLS_NO>40647</CLS_NO>
+    <CLS_ARNAME>حرف اس S شنكار</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>1</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>3</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>24</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>12090</CLS_ID>
+    <CLS_NO>40760</CLS_NO>
+    <CLS_ARNAME>ريشه هلتي راس مربع 8 * 210 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>6</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>6</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>25</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>12213</CLS_ID>
+    <CLS_NO>40776</CLS_NO>
+    <CLS_ARNAME>مفتاح مشترك 36 مم هندىPERFECT</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>25</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>26</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>12214</CLS_ID>
+    <CLS_NO>40777</CLS_NO>
+    <CLS_ARNAME>وصلة مكينة لحام 50 - 70</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>18</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>18</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>27</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>12230</CLS_ID>
+    <CLS_NO>40782</CLS_NO>
+    <CLS_ARNAME>ريشه هلتي 14 * 210 راس مربع</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>10</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>30</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>28</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>12357</CLS_ID>
+    <CLS_NO>40800</CLS_NO>
+    <CLS_ARNAME>طقم ريش ترددي 150 مم 5 قطع</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>15</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>30</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>29</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>12748</CLS_ID>
+    <CLS_NO>40843</CLS_NO>
+    <CLS_ARNAME>غطاء بلاستيك سده 6 * 3</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>49</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>49</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.45</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>22.05</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>30</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>212</CLS_ID>
+    <CLS_NO>100170</CLS_NO>
+    <CLS_ARNAME>?ريشه حديد 1 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.46</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>2.92</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>31</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>238</CLS_ID>
+    <CLS_NO>100196</CLS_NO>
+    <CLS_ARNAME>?ريشه حديد مقاس 14 osco</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>6.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>13</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>32</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>239</CLS_ID>
+    <CLS_NO>100197</CLS_NO>
+    <CLS_ARNAME>?ريشه حديد مقاس 16 osco</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>20.79</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>20.79</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>33</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>257</CLS_ID>
+    <CLS_NO>100215</CLS_NO>
+    <CLS_ARNAME>ريشه هلتى مقاس 10 * 210 هيونداي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>3.65</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>7.3</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>34</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>309</CLS_ID>
+    <CLS_NO>100267</CLS_NO>
+    <CLS_ARNAME>لقمة مسمار زنك 10 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>22</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>22</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.98</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>21.56</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>35</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>310</CLS_ID>
+    <CLS_NO>100268</CLS_NO>
+    <CLS_ARNAME>مفك كهرباء 4 * 190</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>8</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>8</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.88</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>15.04</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>36</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>393</CLS_ID>
+    <CLS_NO>100351</CLS_NO>
+    <CLS_ARNAME>شريط سلامه لاصق اصفر اسود</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.99</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>8.97</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>37</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>399</CLS_ID>
+    <CLS_NO>100357</CLS_NO>
+    <CLS_ARNAME>متر ستور 5 بجلده</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>30</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>30</DOC_QTY_ALL>
+    <DOC_D_PRICE>7</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>210</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>38</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>400</CLS_ID>
+    <CLS_NO>100358</CLS_NO>
+    <CLS_ARNAME>متر 7.5 ستور هاي بجلده</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>14</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>14</DOC_QTY_ALL>
+    <DOC_D_PRICE>9.99</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>139.86</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>39</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>939</CLS_ID>
+    <CLS_NO>100897</CLS_NO>
+    <CLS_ARNAME>حبه مسدس تايوانى 26 مم * تربيعه 2/1</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>6.6</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>13.2</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>40</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3144</CLS_ID>
+    <CLS_NO>1001176</CLS_NO>
+    <CLS_ARNAME>منشار خشب سن طويل قوس</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>10</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>30</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>41</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3217</CLS_ID>
+    <CLS_NO>1001208</CLS_NO>
+    <CLS_ARNAME>مفتاح ابو جلمبو مقاس 12</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>14</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>14</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>42</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3470</CLS_ID>
+    <CLS_NO>1001332</CLS_NO>
+    <CLS_ARNAME>مفتاح كروم مشترك مقاس 10 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>5</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>12.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>43</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3471</CLS_ID>
+    <CLS_NO>1001333</CLS_NO>
+    <CLS_ARNAME>مفتاح مشترك كروم  مقاس 12 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>2.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>44</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3763</CLS_ID>
+    <CLS_NO>12000245</CLS_NO>
+    <CLS_ARNAME>ريشه هلتي 210 * 12 راس مربع </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>12</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>12</DOC_QTY_ALL>
+    <DOC_D_PRICE>9</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>108</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>45</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3843</CLS_ID>
+    <CLS_NO>12000318</CLS_NO>
+    <CLS_ARNAME>ريشه هلتي 16 * 210 مم راس مربع</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>5.53</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>16.59</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>46</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3852</CLS_ID>
+    <CLS_NO>12000325</CLS_NO>
+    <CLS_ARNAME>ريشه حديد 8 مم استيل</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.66</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>1.66</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>47</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3901</CLS_ID>
+    <CLS_NO>12000363</CLS_NO>
+    <CLS_ARNAME>ريشه هلتي 8 * 160 مم هيوندي </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>3.6</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>7.2</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>48</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3904</CLS_ID>
+    <CLS_NO>12000365</CLS_NO>
+    <CLS_ARNAME>ريشه هلتي 18 * 310 مم هيوندي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>9.78</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>9.78</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>49</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3974</CLS_ID>
+    <CLS_NO>12000428</CLS_NO>
+    <CLS_ARNAME>زرادية برتقالي 7 بوصة </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>75</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>150</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>50</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3986</CLS_ID>
+    <CLS_NO>12000440</CLS_NO>
+    <CLS_ARNAME>شاكوش يد حديد 1.5 كيلو </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>25</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>51</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3987</CLS_ID>
+    <CLS_NO>12000441</CLS_NO>
+    <CLS_ARNAME>شاكوش يد حديد 1 كيلو </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>20</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>80</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>52</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4027</CLS_ID>
+    <CLS_NO>12000476</CLS_NO>
+    <CLS_ARNAME>ريشه حديد 2 مم OSCO </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.62</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>3.24</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>53</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4185</CLS_ID>
+    <CLS_NO>12000571</CLS_NO>
+    <CLS_ARNAME>ريشه هلتي 10 * 210 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>6</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>6</DOC_QTY_ALL>
+    <DOC_D_PRICE>4.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>27</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>54</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4390</CLS_ID>
+    <CLS_NO>12000750</CLS_NO>
+    <CLS_ARNAME>ريشه حديد 3 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>10</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>10</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.08</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>20.8</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>55</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4430</CLS_ID>
+    <CLS_NO>12000761</CLS_NO>
+    <CLS_ARNAME>مفتاح راس دريل 13 ملم كوبرا</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>56</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4432</CLS_ID>
+    <CLS_NO>12000763</CLS_NO>
+    <CLS_ARNAME>ميزان مغناطيس 60 سم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>12</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>12</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>57</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4446</CLS_ID>
+    <CLS_NO>12000777</CLS_NO>
+    <CLS_ARNAME>راس لقمه مفك مقاس 45 مم تايواني</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>38</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>38</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.81</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>30.78</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>58</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4552</CLS_ID>
+    <CLS_NO>12000819</CLS_NO>
+    <CLS_ARNAME>منشار حديد اسود</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>4</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>12</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>59</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4557</CLS_ID>
+    <CLS_NO>12000824</CLS_NO>
+    <CLS_ARNAME>ريشه منشار حديد اتجاهين بولندي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.38</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0.38</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>60</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4763</CLS_ID>
+    <CLS_NO>12000880</CLS_NO>
+    <CLS_ARNAME>هوك مفتوح 12 مم * 120</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.89</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>6.23</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>61</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5146</CLS_ID>
+    <CLS_NO>12000952</CLS_NO>
+    <CLS_ARNAME>سكين معجون 2 بوصة</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>5</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>11.25</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>62</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5165</CLS_ID>
+    <CLS_NO>12000955</CLS_NO>
+    <CLS_ARNAME>مفتاح مشترك 24 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>9</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>9</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>63</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5285</CLS_ID>
+    <CLS_NO>12000997</CLS_NO>
+    <CLS_ARNAME>مفتاح مشترك اتوماتيك 19</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>12</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>36</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>64</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5605</CLS_ID>
+    <CLS_NO>12001036</CLS_NO>
+    <CLS_ARNAME>ميزان هندي 30 سم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>19.8</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>39.6</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>65</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>6829</CLS_ID>
+    <CLS_NO>12001265</CLS_NO>
+    <CLS_ARNAME>مبرد حديد 8 بوصه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>6</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>6</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>66</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7430</CLS_ID>
+    <CLS_NO>12001407</CLS_NO>
+    <CLS_ARNAME>خرامة هولسو 102 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>17</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>17</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>67</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7749</CLS_ID>
+    <CLS_NO>12001441</CLS_NO>
+    <CLS_ARNAME>زرادية كبس راس عريض اعوج وادفو</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>57</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>57</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>68</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7751</CLS_ID>
+    <CLS_NO>12001443</CLS_NO>
+    <CLS_ARNAME>دباسة هواء صغيره بي ار 267 اف 30</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>79</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>79</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>69</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7769</CLS_ID>
+    <CLS_NO>12001446</CLS_NO>
+    <CLS_ARNAME>مسدس طلقات كوبرا حديد</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>114.29</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>114.29</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>70</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>229</CLS_ID>
+    <CLS_NO>100187</CLS_NO>
+    <CLS_ARNAME>?دريل شحن بطارية 20 ماكيوت دقاق راس حديد</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>235</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>470</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>71</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>313</CLS_ID>
+    <CLS_NO>100271</CLS_NO>
+    <CLS_ARNAME>صاروخ 4.5 1100 واط توتال TOTAL</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>113.33</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>113.33</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>72</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>662</CLS_ID>
+    <CLS_NO>100620</CLS_NO>
+    <CLS_ARNAME>ماكينة لحام الكتروني 300 امبير روكسن </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>240</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>240</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>73</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>753</CLS_ID>
+    <CLS_NO>100711</CLS_NO>
+    <CLS_ARNAME>دريل 13 ملى /600وات COBRA</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>110</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>110</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>74</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4434</CLS_ID>
+    <CLS_NO>12000765</CLS_NO>
+    <CLS_ARNAME>صاروخ 9 بوصة 2400 وات ماكيوت</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>120</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>360</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>75</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5207</CLS_ID>
+    <CLS_NO>12000963</CLS_NO>
+    <CLS_ARNAME>فيبر 14 بوصة 2700 وات ماكيوت</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>373.33</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>373.33</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>76</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5510</CLS_ID>
+    <CLS_NO>12001026</CLS_NO>
+    <CLS_ARNAME>ماكينة لحام winner 500A</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>515</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>515</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>77</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>6565</CLS_ID>
+    <CLS_NO>12001155</CLS_NO>
+    <CLS_ARNAME>دريل هلتى 26 مم 800 وات ماكيوت</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>249</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>249</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>78</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>6608</CLS_ID>
+    <CLS_NO>12001173</CLS_NO>
+    <CLS_ARNAME>لحام  صينى 4 مم ابو كبري</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>35</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>35</DOC_QTY_ALL>
+    <DOC_D_PRICE>23</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>805</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>79</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>6648</CLS_ID>
+    <CLS_NO>12001197</CLS_NO>
+    <CLS_ARNAME>مسدس بويا 4001 ام توب</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>58.2</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>116.4</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>80</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10434</CLS_ID>
+    <CLS_NO>40541</CLS_NO>
+    <CLS_ARNAME>كاويه لحام 60 وات</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>8.65</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>17.3</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>81</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>11550</CLS_ID>
+    <CLS_NO>40723</CLS_NO>
+    <CLS_ARNAME>بنسة لحام 300 امبير ام توب </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>3</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>3</DOC_QTY_ALL>
+    <DOC_D_PRICE>17</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>51</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>82</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>856</CLS_ID>
+    <CLS_NO>100814</CLS_NO>
+    <CLS_ARNAME>?وجه لحام اسود?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>5</DOC_QTY_ALL>
+    <DOC_D_PRICE>6.71</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>33.55</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>83</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>858</CLS_ID>
+    <CLS_NO>100816</CLS_NO>
+    <CLS_ARNAME>?لحام صينى 3.2 مم ابو كبرى?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>75</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>75</DOC_QTY_ALL>
+    <DOC_D_PRICE>18</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>1350</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>84</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>859</CLS_ID>
+    <CLS_NO>100817</CLS_NO>
+    <CLS_ARNAME>نظارة لحام شفاف موديل المانى WINNER</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>13</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>13</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>32.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>85</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>2822</CLS_ID>
+    <CLS_NO>1001049</CLS_NO>
+    <CLS_ARNAME>بنسه لحام 500 امبير صيني </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>6</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>6</DOC_QTY_ALL>
+    <DOC_D_PRICE>7</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>42</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>86</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4156</CLS_ID>
+    <CLS_NO>12000549</CLS_NO>
+    <CLS_ARNAME>نظارة لحام رياضي اسود</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>2</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>8</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>87</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4847</CLS_ID>
+    <CLS_NO>12000896</CLS_NO>
+    <CLS_ARNAME>نظارة لحام قلاب</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>6.1</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>12.2</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>88</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5647</CLS_ID>
+    <CLS_NO>12001046</CLS_NO>
+    <CLS_ARNAME>لحام  وطني  4 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>48</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>96</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>89</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>438</CLS_ID>
+    <CLS_NO>1396</CLS_NO>
+    <CLS_ARNAME>?خوابير بلاستيك اليماتيك 12 مم?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>8</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>8</DOC_QTY_ALL>
+    <DOC_D_PRICE>3.25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>26</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>90</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7967</CLS_ID>
+    <CLS_NO>2021</CLS_NO>
+    <CLS_ARNAME>مسمار بخابور ويدج انكر 20 * 150</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>6</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>6</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.35</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>14.1</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>91</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8229</CLS_ID>
+    <CLS_NO>2067</CLS_NO>
+    <CLS_ARNAME>مسمار بخابور ودج 12 * 120</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>115</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>115</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.68</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>78.2</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>92</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3778</CLS_ID>
+    <CLS_NO>4012</CLS_NO>
+    <CLS_ARNAME>مسمار صاموله  12*40</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1696</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1696</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>424</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>93</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>437</CLS_ID>
+    <CLS_NO>4013</CLS_NO>
+    <CLS_ARNAME>?صاموله لون ابيض 12 مم?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2673</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2673</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.13</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>347.49</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>94</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3118</CLS_ID>
+    <CLS_NO>11163</CLS_NO>
+    <CLS_ARNAME>?مسمار سن خشن 10 * 100</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>321</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>321</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>80.25</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>95</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8588</CLS_ID>
+    <CLS_NO>40232</CLS_NO>
+    <CLS_ARNAME>وردة مقصوصة اسود</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.1</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0.4</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>96</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8589</CLS_ID>
+    <CLS_NO>40233</CLS_NO>
+    <CLS_ARNAME>مسمار فلنشه 18 * 70</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>311</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>311</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>466.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>97</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>8929</CLS_ID>
+    <CLS_NO>40311</CLS_NO>
+    <CLS_ARNAME>مسمار زنك 14 * 5 بوصة  100 حبه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7</DOC_QTY_ALL>
+    <DOC_D_PRICE>40</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>280</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>98</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>9749</CLS_ID>
+    <CLS_NO>40448</CLS_NO>
+    <CLS_ARNAME>مسمار شنكار خابور بلاستيك 18 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>129</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>129</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.45</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>58.05</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>99</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>9887</CLS_ID>
+    <CLS_NO>40464</CLS_NO>
+    <CLS_ARNAME>مسمار صلب هولندي 3 * 50</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>10</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>100</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10070</CLS_ID>
+    <CLS_NO>40477</CLS_NO>
+    <CLS_ARNAME>مسمار شنكار خابور بلاستيك 16 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>8</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>8</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.45</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>3.6</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>101</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>10440</CLS_ID>
+    <CLS_NO>40547</CLS_NO>
+    <CLS_ARNAME>لقمة مسمار زنك 8 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>14</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>14</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.88</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>12.32</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>102</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>11452</CLS_ID>
+    <CLS_NO>40710</CLS_NO>
+    <CLS_ARNAME>وردة مقاس 22 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>97</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>97</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>24.25</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>103</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>11890</CLS_ID>
+    <CLS_NO>40749</CLS_NO>
+    <CLS_ARNAME>مسمار فلنشة 60 * 22 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>179</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>179</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.75</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>313.25</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>104</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>11990</CLS_ID>
+    <CLS_NO>40755</CLS_NO>
+    <CLS_ARNAME>?مسمار حرف ال مع صامولتين 24 مم* 70</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>20</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>20</DOC_QTY_ALL>
+    <DOC_D_PRICE>11</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>220</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>105</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>12310</CLS_ID>
+    <CLS_NO>40789</CLS_NO>
+    <CLS_ARNAME>مسمار بخابور ويدج انكر 20 * 25</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>3.4</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>13.6</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>106</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>401</CLS_ID>
+    <CLS_NO>100359</CLS_NO>
+    <CLS_ARNAME>?صاموله ابيض 8 مم?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1629</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1629</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.05</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>81.45</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>107</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>403</CLS_ID>
+    <CLS_NO>100361</CLS_NO>
+    <CLS_ARNAME>?مسمار زنك وسط 14 * 1.25? 400 حبه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>2</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>2</DOC_QTY_ALL>
+    <DOC_D_PRICE>45</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>90</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>108</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>405</CLS_ID>
+    <CLS_NO>100363</CLS_NO>
+    <CLS_ARNAME>?مسمار زنك طويل 14 * 2.5?*250 حبه</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1801</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1801</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.13</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>234.13</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>109</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>407</CLS_ID>
+    <CLS_NO>100365</CLS_NO>
+    <CLS_ARNAME>?مسمار حرف ال مع صامولتين 500* 18 ملي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>10</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>10</DOC_QTY_ALL>
+    <DOC_D_PRICE>6.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>65</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>110</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>412</CLS_ID>
+    <CLS_NO>100370</CLS_NO>
+    <CLS_ARNAME>?مسمار اصفر مع خوابير 100 * 10?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>344</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>344</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.45</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>154.8</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>111</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>415</CLS_ID>
+    <CLS_NO>100373</CLS_NO>
+    <CLS_ARNAME>?مسمار اصفر مع خوابير 100 * 16?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>56</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>56</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.1</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>61.6</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>112</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>416</CLS_ID>
+    <CLS_NO>100374</CLS_NO>
+    <CLS_ARNAME>?مسمار اصفر مع خوابير 14 * 100</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>172</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>172</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.6</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>103.2</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>113</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>419</CLS_ID>
+    <CLS_NO>100377</CLS_NO>
+    <CLS_ARNAME>?مسمار نيون اسود 1/4 1 * 8 خشب</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4500</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4500</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.03</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>135</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>114</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>420</CLS_ID>
+    <CLS_NO>100378</CLS_NO>
+    <CLS_ARNAME>?مسمار طلقات صيني?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>12</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>12</DOC_QTY_ALL>
+    <DOC_D_PRICE>5.03</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>60.36</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>115</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>425</CLS_ID>
+    <CLS_NO>100383</CLS_NO>
+    <CLS_ARNAME>?مسمار سن خشن 8 * 60?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>865</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>865</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.15</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>129.75</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>116</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>428</CLS_ID>
+    <CLS_NO>100386</CLS_NO>
+    <CLS_ARNAME>?مسمار اصفر مع خوابير 150 * 12?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>368</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>368</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.9</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>331.2</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>117</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>431</CLS_ID>
+    <CLS_NO>100389</CLS_NO>
+    <CLS_ARNAME>?صاموله اسود 18 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7580</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7580</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.31</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>2349.8</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>118</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>433</CLS_ID>
+    <CLS_NO>100391</CLS_NO>
+    <CLS_ARNAME>?مسمار حرف ال مع صامولتين 22 * 500 مم  7/8</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>63</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>63</DOC_QTY_ALL>
+    <DOC_D_PRICE>10</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>630</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>119</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>435</CLS_ID>
+    <CLS_NO>100393</CLS_NO>
+    <CLS_ARNAME>?مسمار اصفر مع خوابير 60 * 12?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>50</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>50</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.38</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>19</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>120</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>440</CLS_ID>
+    <CLS_NO>100398</CLS_NO>
+    <CLS_ARNAME>?مسمار نيون اسود 8 * 1/2?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>26000</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>26000</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.02</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>520</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>121</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>445</CLS_ID>
+    <CLS_NO>100403</CLS_NO>
+    <CLS_ARNAME>?مسمار صلب ياباني مشكل </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>51</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>51</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.81</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>92.31</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>122</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>447</CLS_ID>
+    <CLS_NO>100405</CLS_NO>
+    <CLS_ARNAME>مسمار قرميد 8*1*1000حبة خشب</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1000</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1000</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.03</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>30</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>123</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>470</CLS_ID>
+    <CLS_NO>100428</CLS_NO>
+    <CLS_ARNAME>مسمار صاموله 10*60</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>40</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>40</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.46</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>18.4</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>124</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>472</CLS_ID>
+    <CLS_NO>100430</CLS_NO>
+    <CLS_ARNAME>مسمار صاموله 10*100</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>29</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>29</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.31</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>8.99</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>125</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>473</CLS_ID>
+    <CLS_NO>100431</CLS_NO>
+    <CLS_ARNAME>صاموله 10 ملم ابيض</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>32</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>32</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.07</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>2.24</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>126</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>645</CLS_ID>
+    <CLS_NO>100603</CLS_NO>
+    <CLS_ARNAME>وردة حديد 10 ملى</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>136</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>136</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.04</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>5.44</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>127</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>646</CLS_ID>
+    <CLS_NO>100604</CLS_NO>
+    <CLS_ARNAME>وردة حديد 12 ملى</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1042</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1042</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.05</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>52.1</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>128</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>647</CLS_ID>
+    <CLS_NO>100605</CLS_NO>
+    <CLS_ARNAME>وردة حديد 14 ملى</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>701</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>701</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.05</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>35.05</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>129</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>648</CLS_ID>
+    <CLS_NO>100606</CLS_NO>
+    <CLS_ARNAME>وردة حديد 16 ملى</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>187</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>187</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.07</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>13.09</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>130</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>678</CLS_ID>
+    <CLS_NO>100636</CLS_NO>
+    <CLS_ARNAME>?طلقات مسدس صيني?</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7</DOC_QTY_ALL>
+    <DOC_D_PRICE>10.13</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>70.91</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>131</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3291</CLS_ID>
+    <CLS_NO>1001251</CLS_NO>
+    <CLS_ARNAME>مسمار سن خشن 10 * 80 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>402</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>402</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>100.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>132</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3322</CLS_ID>
+    <CLS_NO>1001278</CLS_NO>
+    <CLS_ARNAME>وردة فلنشه 19 مم </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>77</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>77</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.11</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>8.47</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>133</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3674</CLS_ID>
+    <CLS_NO>1001414</CLS_NO>
+    <CLS_ARNAME>خوابير بلاستيك اليماتيك 8 مم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>19</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>19</DOC_QTY_ALL>
+    <DOC_D_PRICE>3</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>57</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>134</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3698</CLS_ID>
+    <CLS_NO>1001434</CLS_NO>
+    <CLS_ARNAME>مسمار سن خشن 12 * 80</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>567</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>567</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.38</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>215.46</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>135</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3699</CLS_ID>
+    <CLS_NO>1001435</CLS_NO>
+    <CLS_ARNAME>مسمار سن خشن 12*100</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>346.5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>346.5</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.45</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>155.93</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>136</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3738</CLS_ID>
+    <CLS_NO>1001474</CLS_NO>
+    <CLS_ARNAME>مسمار فلنشه 60 *18 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>580</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>580</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.3</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>754</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>137</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3740</CLS_ID>
+    <CLS_NO>1001476</CLS_NO>
+    <CLS_ARNAME>مسمار فلنشة  20 * 60 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>366</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>366</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.51</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>552.66</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>138</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3776</CLS_ID>
+    <CLS_NO>12000254</CLS_NO>
+    <CLS_ARNAME>مسمار خوابير اصفر  12* 120 ملي</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>150</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>150</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.65</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>97.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>139</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3806</CLS_ID>
+    <CLS_NO>12000285</CLS_NO>
+    <CLS_ARNAME>مسمار اصفر مع خوابير 50 * 10 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>100</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>100</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.27</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>27</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>140</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3822</CLS_ID>
+    <CLS_NO>12000302</CLS_NO>
+    <CLS_ARNAME>مسمار زنك طويل 14 * 3 * 200 حبة </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>7</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>7</DOC_QTY_ALL>
+    <DOC_D_PRICE>48</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>336</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>141</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3825</CLS_ID>
+    <CLS_NO>12000306</CLS_NO>
+    <CLS_ARNAME>صاموله ابيض 16 ملي </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>107</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>107</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.11</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>11.77</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>142</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>3997</CLS_ID>
+    <CLS_NO>12000450</CLS_NO>
+    <CLS_ARNAME>مسمار بخابور ويدج انكر 12 * 100</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>226</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>226</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.75</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>169.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>143</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4071</CLS_ID>
+    <CLS_NO>12000517</CLS_NO>
+    <CLS_ARNAME>مسمار جبس خشن 7 * 2 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.03</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>0.03</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>144</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4261</CLS_ID>
+    <CLS_NO>12000640</CLS_NO>
+    <CLS_ARNAME>مسمار صلب برتقالي 3*50</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>5.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>5.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>145</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4282</CLS_ID>
+    <CLS_NO>12000661</CLS_NO>
+    <CLS_ARNAME>مسمار بخابور ويدج انكر 16 * 120 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>Pcs</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>35</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>35</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.4</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>49</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>146</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4364</CLS_ID>
+    <CLS_NO>12000730</CLS_NO>
+    <CLS_ARNAME>مسمار سن خشن 12 * 70</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>637</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>637</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.37</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>235.69</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>147</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4372</CLS_ID>
+    <CLS_NO>12000736</CLS_NO>
+    <CLS_ARNAME>?مسمار حرف ال مع صامولتين 600 * 20 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>46</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>46</DOC_QTY_ALL>
+    <DOC_D_PRICE>7.96</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>366.16</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>148</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4386</CLS_ID>
+    <CLS_NO>12000746</CLS_NO>
+    <CLS_ARNAME>مسمار جبس ناعم 7 * 1 . 25</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>1</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>1</DOC_QTY_ALL>
+    <DOC_D_PRICE>25</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>25</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>149</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4468</CLS_ID>
+    <CLS_NO>12000788</CLS_NO>
+    <CLS_ARNAME>مسمار زنك 14 * 1 علبة شد العلبه 500</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>66.5</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>66.5</DOC_QTY_ALL>
+    <DOC_D_PRICE>36.41</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>2421.27</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>150</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>4823</CLS_ID>
+    <CLS_NO>12000891</CLS_NO>
+    <CLS_ARNAME>مسمار سن خشن 6 * 80  //// 55</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>196</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>196</DOC_QTY_ALL>
+    <DOC_D_PRICE>0.13</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>25.48</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>151</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5746</CLS_ID>
+    <CLS_NO>12001062</CLS_NO>
+    <CLS_ARNAME>مسمار شنكار 10 ابيض</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>4</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>4</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.15</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>4.6</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>152</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>5948</CLS_ID>
+    <CLS_NO>12001089</CLS_NO>
+    <CLS_ARNAME>مسمار شنكار 12 * 100</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>16</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>16</DOC_QTY_ALL>
+    <DOC_D_PRICE>2.15</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>34.4</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>153</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7165</CLS_ID>
+    <CLS_NO>12001358</CLS_NO>
+    <CLS_ARNAME>مسمار حرف ال مع صامولتين 20 مم * 500 سم</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>97</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>97</DOC_QTY_ALL>
+    <DOC_D_PRICE>7.5</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>727.5</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>154</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7186</CLS_ID>
+    <CLS_NO>12001362</CLS_NO>
+    <CLS_ARNAME>مسمار بخابور ويدج انكر 16 * 100</CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>200</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>200</DOC_QTY_ALL>
+    <DOC_D_PRICE>1.1</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>220</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+  <DOC_DET_TABLE>
+    <DOC_D_ID>155</DOC_D_ID>
+    <DOC_ID>302</DOC_ID>
+    <ST_ID>0</ST_ID>
+    <CLS_ID>7587</CLS_ID>
+    <CLS_NO>12001418</CLS_NO>
+    <CLS_ARNAME>مسمار اسمنت بورد جناحين  1.25 * 7 </CLS_ARNAME>
+    <DOC_D_CLS_BARCODE />
+    <DOC_D_UN_ID>1</DOC_D_UN_ID>
+    <DOC_D_UN_NAME>حبة</DOC_D_UN_NAME>
+    <CE_ID>0</CE_ID>
+    <SM_ID_1>0</SM_ID_1>
+    <DOC_D_QLT>6</DOC_D_QLT>
+    <DOC_D_QLT_FREE>0</DOC_D_QLT_FREE>
+    <DOC_QTY_ALL>6</DOC_QTY_ALL>
+    <DOC_D_PRICE>30</DOC_D_PRICE>
+    <DOC_D_FORIGNVALUE>180</DOC_D_FORIGNVALUE>
+    <DOC_D_DIS1_FORIGNVALUE>0</DOC_D_DIS1_FORIGNVALUE>
+    <DOC_D_DIS2_FORIGNVALUE>0</DOC_D_DIS2_FORIGNVALUE>
+    <DOC_D_DIS3_FORIGNVALUE>0</DOC_D_DIS3_FORIGNVALUE>
+    <DOC_D_INC1_FORIGNVALUE>0</DOC_D_INC1_FORIGNVALUE>
+    <DOC_D_INC2_FORIGNVALUE>0</DOC_D_INC2_FORIGNVALUE>
+    <DOC_D_INC3_FORIGNVALUE>0</DOC_D_INC3_FORIGNVALUE>
+    <DOC_D_NOTA_1>توريد جرد المعرض - العام  2026- المكتب </DOC_D_NOTA_1>
+    <DOC_D_PATCH_NO />
+    <DOC_D_IS_COLOR />
+    <DOC_D_IS_SIZE />
+    <DOC_D_IS_SUM>0</DOC_D_IS_SUM>
+    <DOC_D_TAX>0</DOC_D_TAX>
+    <DOC_D_IS_OUT>1</DOC_D_IS_OUT>
+    <DATAMATRIX />
+  </DOC_DET_TABLE>
+</NewDataSet>
